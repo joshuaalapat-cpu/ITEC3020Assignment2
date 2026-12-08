@@ -9,8 +9,7 @@ Name: Kwame Kiwaati Student Number: 220643698
 Selected Website Theme
 My Personal To-Do List 
 
-Project Description
-
+Project Description 
 JavaScript Interactions
 
 Technologies Used
