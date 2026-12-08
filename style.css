@@ -1,0 +1,266 @@
+
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111111;
+    color: #f5f5f5;
+    margin: 0;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+#root {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ==============================
+   MAIN HEADING
+============================== */
+
+h1 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+#root > div > p {
+    text-align: center;
+    color: #aaaaaa;
+    margin-bottom: 35px;
+    font-size: 15px;
+}
+
+/* ==============================
+   TASK INPUT FORM
+============================== */
+
+.task-form {
+    display: flex;
+    gap: 12px;
+    margin: 0 auto 35px;
+    max-width: 950px;
+}
+
+.task-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    background-color: #202020;
+    border: 1px solid #383838;
+    border-radius: 7px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.task-form input::placeholder {
+    color: #888888;
+}
+
+.task-form input:focus {
+    border-color: #e32636;
+    box-shadow: 0 0 0 2px rgba(227, 38, 54, 0.15);
+}
+
+.task-form button {
+    background-color: #d91e32;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.task-form button:hover {
+    background-color: #a91425;
+}
+
+/* ==============================
+   TASK BOARD
+============================== */
+
+.task-board {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+
+.task-column {
+    background-color: #1b1b1b;
+    border: 1px solid #303030;
+    border-top: 3px solid #d91e32;
+    padding: 20px;
+    border-radius: 9px;
+    min-height: 350px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.task-column h2 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.task-column > p {
+    color: #999999;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* ==============================
+   TASK CARDS
+============================== */
+
+.task-card {
+    background-color: #252525;
+    border: 1px solid #383838;
+    border-left: 4px solid #d91e32;
+    padding: 15px;
+    margin-top: 13px;
+    border-radius: 7px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.task-card:hover {
+    border-color: #d91e32;
+    transform: translateY(-2px);
+}
+
+.task-card h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 9px;
+    overflow-wrap: anywhere;
+}
+
+.task-card p {
+    color: #aaaaaa;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+/* ==============================
+   TASK CARD BUTTONS
+============================== */
+
+.task-card button {
+    padding: 8px 12px;
+    margin-right: 7px;
+    margin-bottom: 8px;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.task-card button:first-of-type {
+    background-color: #a91d2d;
+    color: white;
+}
+
+.task-card button:first-of-type:hover {
+    background-color: #d91e32;
+}
+
+.task-card button:nth-of-type(2) {
+    background-color: #383838;
+    color: #eeeeee;
+}
+
+.task-card button:nth-of-type(2):hover {
+    background-color: #555555;
+}
+
+/* ==============================
+   TASK STATUS DROPDOWN
+============================== */
+
+.task-card select {
+    display: block;
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    background-color: #171717;
+    color: #eeeeee;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    cursor: pointer;
+    outline: none;
+}
+
+.task-card select:focus {
+    border-color: #d91e32;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 900px) {
+    body {
+        padding: 25px;
+    }
+
+    .task-board {
+        gap: 12px;
+    }
+
+    .task-column {
+        padding: 14px;
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 20px 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .task-board {
+        grid-template-columns: 1fr;
+    }
+
+    .task-column {
+        min-height: 200px;
+    }
+
+    .task-form {
+        flex-direction: column;
+    }
+
+    .task-form button {
+        width: 100%;
+    }
+}
+
+/* PAGE FOOTER */
+
+.page-footer {
+    text-align: center;
+    color: #777777;
+    font-size: 12px;
+    margin-top: 50px;
+    padding: 15px;
+}
