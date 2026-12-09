@@ -3,7 +3,7 @@
 Group Members:
 Name: Joshua Alappatt Johnson, Student Number: 220456356
 Name: Kanan Huseynov Student, Student Number: 220573812
-Name: Kwame Kiwaati Student, Student Number: 220643698
+Name: Kwame Kitawi Student, Student Number: 220643698
 
 Selected Website Theme - Personal To - Do List
 
