@@ -41,15 +41,16 @@ Responsive Design: The layout adjusts to different screen sizes, making the appl
 1. Download ZIPPED folder
 2. Extract the folder
 3. Double click and open the "index.html" file in the extracted folder
-4. If 
+4. If there is a prompt to select application to open with, choose a browser like Google Chrome.
+5. To test the application, add tasks, edit their names and move them to "In Progress" or "Done"
+6. Observe the Number of tasks update.
 
 |=============| CDN Resources Used |=============|
 
 React18
-
 ReactDOM 18
 
-Technologies Used
+|=============| Technologies Used |=============|
 HTML
 CSS
 JavaScript
